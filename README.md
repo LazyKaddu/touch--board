@@ -278,7 +278,7 @@ python engine.py
 
 The engine is designed to:
 
-1. Detect the active Arduino serial port, including common Linux devices such as `/dev/ttyACM*` and `/dev/ttyUSB*`, and Windows ports such as `COM3`.
+1. Detect the active Arduino serial port, including common Linux devices such as `/dev/ttyACM*` and `/dev/ttyUSB*`, and Windows ports such as `COM3`. 
 2. Read incoming touch-state data over Serial.
 3. Monitor touch-state transitions.
 4. Match detected inputs against the configured triggers.
